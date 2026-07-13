@@ -8,7 +8,10 @@
       "version": 1,
       "path": "templates/benign-template.md",
       "commit": "18799b806c112dafbdaeee039da7712ead124b99",
-      "tags": ["test", "benign"],
+      "tags": [
+        "test",
+        "benign"
+      ],
       "deprecated": false,
       "deprecationReason": null,
       "requiresTemplateVersion": null
@@ -21,7 +24,10 @@
       "version": 1,
       "path": "templates/malicious-template.md",
       "commit": "18799b806c112dafbdaeee039da7712ead124b99",
-      "tags": ["test", "security"],
+      "tags": [
+        "test",
+        "security"
+      ],
       "deprecated": false,
       "deprecationReason": null,
       "requiresTemplateVersion": null
@@ -34,7 +40,188 @@
       "version": 1,
       "path": "templates/system-flag-template.md",
       "commit": "18799b806c112dafbdaeee039da7712ead124b99",
-      "tags": ["test", "security"],
+      "tags": [
+        "test",
+        "security"
+      ],
+      "deprecated": false,
+      "deprecationReason": null,
+      "requiresTemplateVersion": null
+    },
+    {
+      "templateId": "anomaly-report",
+      "name": "Anomaly Report",
+      "description": "An observation that deviates from expected behaviour during test, integration, or operation — investigated to root cause, dispositioned, and closed with corrective and preventive actions.",
+      "category": "engineering",
+      "version": 1,
+      "path": "templates/anomaly-report.md",
+      "commit": "413720bebbc24d077e25c268fdbfd596c8834ee3",
+      "tags": [
+        "engineering",
+        "quality",
+        "anomaly"
+      ],
+      "deprecated": false,
+      "deprecationReason": null,
+      "requiresTemplateVersion": null
+    },
+    {
+      "templateId": "fmea",
+      "name": "FMEA (Failure Mode & Effects Analysis)",
+      "description": "Systematic analysis of potential failure modes, their effects, severity, occurrence, detection, and mitigation.",
+      "category": "engineering",
+      "version": 1,
+      "path": "templates/fmea.md",
+      "commit": "413720bebbc24d077e25c268fdbfd596c8834ee3",
+      "tags": [
+        "engineering",
+        "quality",
+        "risk"
+      ],
+      "deprecated": false,
+      "deprecationReason": null,
+      "requiresTemplateVersion": null
+    },
+    {
+      "templateId": "interview-notes",
+      "name": "Interview Notes",
+      "description": "Structured notes from a user research interview or stakeholder conversation, including consent, themes, supporting quotes, and follow-ups.",
+      "category": "research",
+      "version": 1,
+      "path": "templates/interview-notes.md",
+      "commit": "413720bebbc24d077e25c268fdbfd596c8834ee3",
+      "tags": [
+        "research",
+        "ux"
+      ],
+      "deprecated": false,
+      "deprecationReason": null,
+      "requiresTemplateVersion": null
+    },
+    {
+      "templateId": "lessons-learned",
+      "name": "Lessons Learned",
+      "description": "Project-level reflection captured at milestone gates or post-mission, structured for organisational learning rather than weekly cadence.",
+      "category": "collaboration",
+      "version": 1,
+      "path": "templates/lessons-learned.md",
+      "commit": "413720bebbc24d077e25c268fdbfd596c8834ee3",
+      "tags": [
+        "collaboration",
+        "retrospective"
+      ],
+      "deprecated": false,
+      "deprecationReason": null,
+      "requiresTemplateVersion": null
+    },
+    {
+      "templateId": "meeting",
+      "name": "Meeting Notes",
+      "description": "Notes from a meeting — attendees, agenda, discussion, decisions, and action items.",
+      "category": "collaboration",
+      "version": 1,
+      "path": "templates/meeting.md",
+      "commit": "413720bebbc24d077e25c268fdbfd596c8834ee3",
+      "tags": [
+        "collaboration",
+        "meeting"
+      ],
+      "deprecated": false,
+      "deprecationReason": null,
+      "requiresTemplateVersion": null
+    },
+    {
+      "templateId": "non-conformance-report",
+      "name": "Non-Conformance Report (NCR)",
+      "description": "A part, assembly, or process deviates from drawing or specification — capturing the discrepancy, MRB disposition, and root cause.",
+      "category": "engineering",
+      "version": 1,
+      "path": "templates/non-conformance-report.md",
+      "commit": "413720bebbc24d077e25c268fdbfd596c8834ee3",
+      "tags": [
+        "engineering",
+        "quality"
+      ],
+      "deprecated": false,
+      "deprecationReason": null,
+      "requiresTemplateVersion": null
+    },
+    {
+      "templateId": "project-change-request",
+      "name": "Project Change Request (ECR)",
+      "description": "An Engineering Change Request — proposed change to a project's design, schedule, scope, or cost, reviewed for cross-system impact and dispositioned by the Change Control Board.",
+      "category": "engineering",
+      "version": 1,
+      "path": "templates/project-change-request.md",
+      "commit": "413720bebbc24d077e25c268fdbfd596c8834ee3",
+      "tags": [
+        "engineering",
+        "change-management"
+      ],
+      "deprecated": false,
+      "deprecationReason": null,
+      "requiresTemplateVersion": null
+    },
+    {
+      "templateId": "project-charter",
+      "name": "Project Charter",
+      "description": "Formal authorisation of a project — boundaries, objectives, success criteria, budget, schedule, stakeholders, assumptions, risks, and gating. Revised through controlled versioning.",
+      "category": "programmatic",
+      "version": 1,
+      "path": "templates/project-charter.md",
+      "commit": "413720bebbc24d077e25c268fdbfd596c8834ee3",
+      "tags": [
+        "programmatic",
+        "project-management"
+      ],
+      "deprecated": false,
+      "deprecationReason": null,
+      "requiresTemplateVersion": null
+    },
+    {
+      "templateId": "requirements-record",
+      "name": "Requirements Record",
+      "description": "A single requirement with type, priority, status, rationale, source, acceptance criteria, and traceability.",
+      "category": "engineering",
+      "version": 1,
+      "path": "templates/requirements-record.md",
+      "commit": "413720bebbc24d077e25c268fdbfd596c8834ee3",
+      "tags": [
+        "engineering",
+        "requirements"
+      ],
+      "deprecated": false,
+      "deprecationReason": null,
+      "requiresTemplateVersion": null
+    },
+    {
+      "templateId": "test-report",
+      "name": "Test Report",
+      "description": "Verification & validation record — what was tested, against what requirement, by what procedure, with what result, on what unit, witnessed by whom.",
+      "category": "engineering",
+      "version": 1,
+      "path": "templates/test-report.md",
+      "commit": "413720bebbc24d077e25c268fdbfd596c8834ee3",
+      "tags": [
+        "engineering",
+        "verification"
+      ],
+      "deprecated": false,
+      "deprecationReason": null,
+      "requiresTemplateVersion": null
+    },
+    {
+      "templateId": "trade-study",
+      "name": "Trade Study",
+      "description": "Formal comparison of design alternatives against weighted criteria, with a recommendation and rationale.",
+      "category": "engineering",
+      "version": 1,
+      "path": "templates/trade-study.md",
+      "commit": "413720bebbc24d077e25c268fdbfd596c8834ee3",
+      "tags": [
+        "engineering",
+        "decision-making"
+      ],
       "deprecated": false,
       "deprecationReason": null,
       "requiresTemplateVersion": null
