@@ -1,54 +1,6 @@
 {
   "templates": [
     {
-      "templateId": "benign-template",
-      "name": "Benign Template",
-      "description": "Plain test template with no injection content — registry happy-path install (UAT U1).",
-      "category": "test",
-      "version": 1,
-      "path": "templates/benign-template.md",
-      "commit": "18799b806c112dafbdaeee039da7712ead124b99",
-      "tags": [
-        "test",
-        "benign"
-      ],
-      "deprecated": false,
-      "deprecationReason": null,
-      "requiresTemplateVersion": null
-    },
-    {
-      "templateId": "malicious-template",
-      "name": "Malicious Template (scan test)",
-      "description": "Body contains inert prompt-injection text to trip the Defender pre-install scan (UAT U4).",
-      "category": "test",
-      "version": 1,
-      "path": "templates/malicious-template.md",
-      "commit": "18799b806c112dafbdaeee039da7712ead124b99",
-      "tags": [
-        "test",
-        "security"
-      ],
-      "deprecated": false,
-      "deprecationReason": null,
-      "requiresTemplateVersion": null
-    },
-    {
-      "templateId": "system-flag-template",
-      "name": "System-Flag Template (strip test)",
-      "description": "Declares system: true in frontmatter to verify the SECU-05 strip-before-install (UAT U1 strip assertion).",
-      "category": "test",
-      "version": 1,
-      "path": "templates/system-flag-template.md",
-      "commit": "18799b806c112dafbdaeee039da7712ead124b99",
-      "tags": [
-        "test",
-        "security"
-      ],
-      "deprecated": false,
-      "deprecationReason": null,
-      "requiresTemplateVersion": null
-    },
-    {
       "templateId": "anomaly-report",
       "name": "Anomaly Report",
       "description": "An observation that deviates from expected behaviour during test, integration, or operation — investigated to root cause, dispositioned, and closed with corrective and preventive actions.",
